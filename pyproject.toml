@@ -24,9 +24,9 @@ classifiers = [
 ]
 dependencies = [
   "reportlab==4.2.5",
-  "Pillow==11.1.0",
+  "Pillow>=10.0.0",
   "pdf2image==1.17.0",
-  "plasmapdf==0.1.1",
+  "plasmapdf>=0.1.2",
 ]
 
 [project.urls]
